@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tres Hábitos — Tu tracker personal</title>
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+
+  <header class="cabecera" role="banner">
+    <div class="cabecera__contenido">
+      <h1 class="cabecera__titulo">🌱 Tres Hábitos</h1>
+      <p class="cabecera__subtitulo" id="contador-hoy">Cargando...</p>
+    </div>
+    <button class="btn btn-claro" id="btn-nuevo-habito" type="button" aria-label="Crear nuevo hábito">
+      + Nuevo hábito
+    </button>
+  </header>
+
+  <main class="contenido-principal" id="contenido-principal" role="main">
+
+    <section class="seccion-habitos" aria-labelledby="titulo-habitos">
+      <h2 class="sr-only" id="titulo-habitos">Mis hábitos de hoy</h2>
+      <div class="lista-habitos" id="lista-habitos" role="list"></div>
+    </section>
+
+    <section class="estado-vacio" id="estado-vacio" aria-hidden="true" hidden>
+      <div class="estado-vacio__icono">🌟</div>
+      <h2 class="estado-vacio__titulo">¡Empieza tu camino!</h2>
+      <p class="estado-vacio__texto">Aún no tienes hábitos. Crea tu primero y comienza a construir una mejor versión de ti.</p>
+      <button class="btn btn-primario" id="btn-nuevo-habito-vacio" type="button">
+        Crear mi primer hábito
+      </button>
+    </section>
+
+  </main>
+
+  <div class="toast-contenedor" id="toast-contenedor" aria-live="polite" aria-atomic="true"></div>
+
+  <div class="modal-overlay" id="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-titulo" hidden>
+    <div class="modal-caja" id="modal-caja">
+      <div class="modal-encabezado">
+        <h2 class="modal-titulo" id="modal-titulo"></h2>
+        <button class="btn-cerrar-modal" id="btn-cerrar-modal" type="button" aria-label="Cerrar">✕</button>
+      </div>
+      <div class="modal-cuerpo" id="modal-cuerpo"></div>
+      <div class="modal-pie" id="modal-pie"></div>
+    </div>
+  </div>
+
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/streak.js"></script>
+  <script src="assets/js/progress.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
